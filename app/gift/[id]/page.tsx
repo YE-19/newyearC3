@@ -3,8 +3,8 @@ import type { Metadata } from 'next'
 
 export async function generateMetadata(): Promise<Metadata> {
   return {
-    title: 'Happy New Year! 🎆',
-    description: 'A special New Year message',
+    title: 'A Special New Year Gift 🎆',
+    description: 'A heartfelt New Year message for a special someone.',
   }
 }
 

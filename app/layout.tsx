@@ -9,11 +9,11 @@ const siteUrl = process.env.NEXT_PUBLIC_SITE_URL
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'A Special New Year Gift For Mariam 🎆',
-  description: 'A heartfelt New Year message from Ahmed.',
+  title: 'A Special New Year Gift 🎆',
+  description: 'A heartfelt New Year message for a special someone.',
   openGraph: {
-    title: 'A Special New Year Gift For Mariam 🎆',
-    description: 'A heartfelt New Year message from Ahmed.',
+    title: 'A Special New Year Gift 🎆',
+    description: 'A heartfelt New Year message for a special someone.',
     type: 'website',
     images: [
       {
@@ -24,8 +24,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'A Special New Year Gift For Mariam 🎆',
-    description: 'A heartfelt New Year message from Ahmed.',
+    title: 'A Special New Year Gift 🎆',
+    description: 'A heartfelt New Year message for a special someone.',
     images: ['/images/Linkp.png'],
   },
 }
